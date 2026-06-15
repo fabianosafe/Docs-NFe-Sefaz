@@ -1,0 +1,14 @@
+# Documentos baixados/convertidos (conteúdo público da SEFAZ, não versionar)
+sefaz-documentos/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editores
+.vscode/
+.idea/
+.DS_Store
